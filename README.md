@@ -1,8 +1,8 @@
-# bob_moondream_msgs ROS Package
+# ROS Package [bob_moondream_msgs](https://github.com/bob-ros2/bob_moondream_msgs)
 
 ## Overview
 
-This package contains the custom ROS 2 service definitions required for interacting with the [` bob_moondream`](https://github.com/bob-ros2/bob_moondream) node. See also:
+This package contains the custom ROS 2 service definitions required for interacting with the [`bob_moondream`](https://github.com/bob-ros2/bob_moondream) node. See also:
 - [vikhyatk/moondream2 at Huggingface](https://huggingface.co/vikhyatk/moondream2)
 
 ---
